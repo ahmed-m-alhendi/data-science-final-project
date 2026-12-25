@@ -26,6 +26,7 @@ These are associations. The analysis does not show that overtime, pay or departm
 - Converted column names to `snake_case`, checked for duplicates, removed constant columns and set categorical types
 - Compared groups with Pandas and calculated income statistics with NumPy
 - Practiced object-oriented design and custom exceptions in `src/`
+- Plotted the results with Matplotlib
 - Exported the cleaned data and results to a multi-sheet Excel report
 
 ## Project structure
